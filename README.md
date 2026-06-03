@@ -77,12 +77,6 @@ AI-powered civic issue reporting platform for smart cities.
 
 ---
 
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=SoumyaDhole)
-
----
-
 ## 📫 Connect With Me
 
 - LinkedIn: (https://www.linkedin.com/in/soumya-dhole-63629228a/)
