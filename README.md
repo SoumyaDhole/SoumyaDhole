@@ -1,75 +1,85 @@
-# Hi, I'm Soumya Dhole 👋
+<h1 align="center">Hi 👋, I'm Soumya Dhole</h1>
+<h3 align="center">AI/ML Enthusiast | Data Science Student | Full Stack Developer</h3>
 
-### AI/ML Enthusiast | Data Science Student | Java DSA | Full Stack Developer
-
-I'm passionate about building AI-powered applications, data-driven solutions, and scalable full-stack systems. Currently focused on Artificial Intelligence, Machine Learning, Data Science, and Backend Development.
+<p align="center">
+Building AI-powered applications, scalable systems, and data-driven solutions.
+</p>
 
 ---
 
 ## 🚀 About Me
 
 - 🎓 B.Tech Student
-- 💻 Solving DSA problems using Java
-- 🤖 Building AI & Machine Learning projects
-- 🌐 Learning Full Stack Development
-- 📊 Interested in Data Science & Big Data
-- 🚀 Open to Internships and Collaboration Opportunities
+- 💻 Strong foundation in DSA using Java
+- 🤖 Building AI & Machine Learning Projects
+- 🌐 Full Stack Development with React & Spring Boot
+- 📊 Interested in Data Science and Big Data
+- 🚀 Open to Internships and Collaboration
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Languages
-- Java
-- Python
-- React
-- SQL
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
 ### Frameworks & Tools
-- Spring Boot
-- React
-- Node.js
-- Apache Spark
-- Git & GitHub
-- MySQL
-
-### AI / Data Science
-- Machine Learning
-- NLP
-- Data Analysis
-- Pandas
-- NumPy
-- Scikit-Learn
+![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
 ## 🌟 Featured Projects
 
 ### 📄 Paper Eval
-AI-powered Answer Evaluation System using NLP and Machine Learning for automated answer checking.
+AI-powered Answer Evaluation System using NLP and Machine Learning.
 
 ### 🔍 X-RAG Auditor
-Explainable Retrieval-Augmented Generation (RAG) system for intelligent document auditing and analysis.
+Explainable Retrieval-Augmented Generation (RAG) system for auditing complex documents.
 
 ### 📈 Productivity Tracker
-Task and productivity management application built with modern web technologies.
+Modern productivity and task management application.
 
 ### 📊 Social Media User Behavior Analysis
-Big Data project using Apache Spark for behavioral insights and visualization.
+Big Data project using Apache Spark for behavioral insights.
 
 ### 🏙️ UrbanFix
 AI-powered civic issue reporting platform for smart cities.
 
 ---
 
-## 🎯 Currently Learning
+## 📚 Currently Learning
 
-- Generative AI
-- Machine Learning
 - Advanced DSA (Java)
 - Spring Boot
+- Machine Learning
+- Generative AI
 - System Design
 - RAG Applications
+
+---
+
+## 📈 GitHub Stats
+
+![Soumya's GitHub stats](https://github-readme-stats.vercel.app/api?username=SoumyaDhole&show_icons=true)
+
+---
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SoumyaDhole&layout=compact)
+
+---
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=SoumyaDhole)
 
 ---
 
@@ -80,4 +90,4 @@ AI-powered civic issue reporting platform for smart cities.
 
 ---
 
-⭐ Always building, learning, and improving.
+⭐ Always learning, building, and improving.
